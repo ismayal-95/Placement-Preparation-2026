@@ -1,3 +1,5 @@
+https://leetcode.com/problems/concatenation-of-array/description/
+
 class ConcatenationOfArray {
     public int[] getConcatenation(int[] nums) {
         int n=nums.length;
