@@ -49,3 +49,28 @@
 - Row-major traversal of a sorted matrix
 - Constructor overloading and object initialization
 - Return type alone cannot distinguish overloaded methods
+## Day 4 - 17 December 2026
+
+### DSA
+
+- [x] Two Sum II - Input Array Is Sorted
+- [x] Move Zeroes
+- [x] Opposite-direction Two Pointers
+- [x] Same-direction Two Pointers (Fast and Slow)
+- [x] Difference between HashMap and Two Pointers
+
+### Java
+
+- [x] Static Variables
+- [x] Static Methods
+- [x] Difference between Static and Non-static Members
+- [x] Student Management coding exercise using Static Keyword
+
+### Key learnings
+
+- Using Two Pointers to solve problems efficiently
+- Using sorted array properties to find target pairs
+- Maintaining relative order while moving zeroes
+- Understanding shared static variables
+- Calling static methods using the class name
+- Static methods cannot directly access non-static members
