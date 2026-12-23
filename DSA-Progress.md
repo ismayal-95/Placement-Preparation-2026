@@ -74,3 +74,111 @@
 - Understanding shared static variables
 - Calling static methods using the class name
 - Static methods cannot directly access non-static members
+
+## Day 5 - 18 December 2026
+
+### DSA
+
+- [x] Maximum Sum Subarray of Size K
+- [x] Longest Substring Without Repeating Characters
+- [x] Fixed-size Sliding Window
+- [x] Variable-size Sliding Window
+
+### Java
+
+- [x] final Variables
+- [x] final Methods
+- [x] final Classes
+- [x] Blank final Instance Variables
+- [x] Combining static and final Keywords
+- [x] Bank class coding exercise
+
+### Key learnings
+
+- Sliding Window technique for fixed and variable-size problems
+- Using HashSet to track unique characters
+- Difference between final variables, methods and classes
+- Initializing final instance variables through constructors
+- Combining static and final keywords
+
+## Day 6 - 20 December 2026
+
+### DSA
+
+- [x] Range Sum Query - Immutable (LeetCode 303)
+- [x] Subarray Sum Equals K (LeetCode 560)
+- [x] Prefix Sum technique
+- [x] Prefix Sum + HashMap
+
+### Java
+
+- [x] Inheritance
+- [x] Types of Inheritance
+- [x] Method Overriding
+- [x] Runtime Polymorphism
+- [x] Dynamic Method Dispatch
+- [x] Parent Reference and Child Object
+- [x] Vehicle and Car coding exercise
+
+### Key learnings
+
+- Using Prefix Sum for efficient range-sum queries
+- Using HashMap frequency counting with Prefix Sum
+- Handling negative numbers in subarray-sum problems
+- Difference between reference type and actual object type
+- Understanding method overriding and runtime polymorphism
+- Compile-time method accessibility and runtime method selection
+
+## Day 7 - 21 December 2026
+
+### DSA
+
+- [x] Maximum Subarray (Kadane's Algorithm)
+- [x] Tracking Maximum Subarray Indices
+- [x] Maximum Product Subarray (LeetCode 152)
+- [x] Maximum and Minimum Product Tracking
+
+### Java
+
+- [x] Abstract Classes
+- [x] Abstract Methods and Concrete Methods
+- [x] Constructors in Abstract Classes
+- [x] Static Methods in Abstract Classes
+- [x] Interfaces
+- [x] Multiple Inheritance using Interfaces
+- [x] Abstract Classes Implementing Interfaces
+- [x] Payment System coding exercise
+
+### Key learnings
+
+- Kadane's Algorithm for maximum subarray sum
+- Tracking maximum and minimum products to handle negative numbers
+- Difference between current maximum product and overall result
+- Understanding abstract classes and interfaces
+- Combining inheritance and interfaces in Java
+- Constructor chaining using super()
+
+## Day 8 - 23 December 2026
+
+### DSA
+- [x] Binary Search (LeetCode 704)
+- [x] Search Insert Position (LeetCode 35)
+- [x] Find First and Last Position (LeetCode 34)
+
+### Java
+- [x] Exception Handling
+- [x] Checked and Unchecked Exceptions
+- [x] try, catch and finally
+- [x] throw vs throws
+- [x] Exception Handling MCQs
+
+### Aptitude
+- [x] Percentage shortcuts
+- [x] Mental calculation practice
+- [x] Percentage increase and reverse percentage calculations
+
+### Key Learnings
+- Binary Search boundary-based searching
+- Finding first and last occurrences using two binary searches
+- Java exception handling mechanisms
+- Faster percentage calculations
